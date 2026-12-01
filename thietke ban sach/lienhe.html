@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Netabooks</title>
+    <link rel="icon" type="image/png" href="NETABOOKS.svg">
+    <link rel="stylesheet" href="bansach.css">
+    <link rel="stylesheet" href="lienhe.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+  <div class="logo"><i class="fa-solid fa-book-open"></i> NETA<span>BOOKS</span></div>
+  <nav>
+  <a href="bansach.html">Trang chủ</a>
+  <a href="sachbanchay.html">Sách bán chạy</a>
+  <a href="tintuc.html">Tin tức</a>
+  <a href="lienhe.html">Liên hệ</a>
+</nav>
+  <a href="giohang.html" class="cart" style="text-decoration: none; color: white;">🛒 Giỏ hàng (<span id="cart-count">0</span>)</a>
+</header>
+
+<div class="contact-container">
+  <div class="contact-header-title">
+    <h2>Kết Nối Với <span style="color: var(--accent-color);">NETABOOKS</span></h2>
+    <p>Chúng tôi luôn sẵn sàng lắng nghe mọi thắc mắc, đóng góp hoặc yêu cầu tư vấn sách từ bạn!</p>
+  </div>
+
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <h3>Thông Tin Cửa Hàng</h3>
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <strong>Địa chỉ:</strong>
+          <p>TP. An Giang</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <strong>Điện thoại:</strong>
+          <p>0386 668 224</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <strong>Email:</strong>
+          <p>support@netabooks.vn</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-clock"></i>
+        <div>
+          <strong>Giờ làm việc:</strong>
+          <p>8:00 - 21:00 (Từ Thứ Hai đến Thứ Sáu)</p>
+          <p>9:00 - 21:45 (Từ Thứ Bảy đến Chủ Nhật)</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-box">
+      <h3>Gửi Tin Nhắn Cho Chúng Tôi</h3>
+      <form onsubmit="submitContact(event)">
+        <div class="form-group">
+          <label for="name">Họ và tên</label>
+          <input type="text" id="name" placeholder="Nhập họ và tên của bạn..." required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Nhập email của bạn..." required>
+        </div>
+        <div class="form-group">
+          <label for="message">Nội dung liên hệ</label>
+          <textarea id="message" rows="5" placeholder="Nhập nội dung bạn cần hỗ trợ..." required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Gửi Tin Nhắn</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div>
+      <h2>NETA<span>BOOKS</span></h2>
+      <p>Chuyên cung cấp các loại sách văn học, kỹ năng, kinh tế và thiếu nhi chính hãng.</p>
+    </div>
+    <div>
+      <h3>Liên hệ</h3>
+      <p>📍 TP. Long Xuyên</p>
+      <p>👨‍💻 Anh Tuấn</p>
+      <p>📞 0386 668 224</p>
+      <p>📩 Cá Nhân: acctkphu07@gmail.com</p>
+      <p>✉️ support@netabooks.vn</p>
+    </div>
+    <div>
+      <h3>Kết nối với chúng tôi</h3>
+      <p>Facebook | Instagram | YouTube</p>
+      <a href="URL_FACEBOOK_CỦA_BẠN" target="_blank">Facebook</a> 
+      <a href="URL_INSTAGRAM_CỦA_BẠN" target="_blank">Instagram</a> 
+      <a href="http://www.youtube.com/@BlackOfficialVN" target="_blank">YouTube</a>
+    </div>
+  </div>
+  <p class="copyright">© 2026 NETABOOKS. All Rights Reserved.</p>
+</footer>
+
+<script src="bansach.js"></script>
+<script>
+  function submitContact(event) {
+    event.preventDefault();
+    alert("Cảm ơn bạn đã liên hệ! Netabooks sẽ phản hồi trong thời gian sớm nhất.");
+    event.target.reset();
+  }
+</script>
+</body>
+</html>
