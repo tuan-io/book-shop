@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookShop — Cửa Hàng Sách Trực Tuyến</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">BookShop</a>
+      <nav class="nav-links">
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#danh-muc">Danh mục sách</a>
+        <a href="#gio-hang">Giỏ hàng (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="trang-chu" class="hero">
+    <div class="container">
+      <h1>Khám phá tri thức mỗi ngày</h1>
+      <p> Tuyển chọn sách hay, giao diện mượt mà trên điện thoại lẫn máy tính, đặt mua nhanh chóng.</p>
+      <a href="#danh-muc" class="btn-primary">Xem sách nổi bật</a>
+    </div>
+  </section>
+
+  <main id="danh-muc" class="container main-grid">
+    <section class="books-section">
+      <div class="section-head">
+        <h2>Danh sách sách nổi bật</h2>
+        <div id="category-filters" class="filters"></div>
+      </div>
+      <div id="book-list" class="book-grid"></div>
+    </section>
+
+    <aside id="gio-hang" class="cart-panel">
+      <h2>Giỏ hàng của bạn</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Tổng cộng:</span>
+          <strong id="cart-total">0₫</strong>
+        </div>
+        <button id="checkout-btn" class="btn-checkout" type="button">Đặt hàng</button>
+        <p id="checkout-message" class="checkout-msg" aria-live="polite"></p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
